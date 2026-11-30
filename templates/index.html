@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sahayak AI — Your voice-first helper</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+<body>
+<header>
+<a class="brand" href="/">✦ Sahayak AI</a>
+<nav>
+<a href="#how">How it works</a>
+<a href="#assistants">Our assistants</a>
+<a href="#about">About</a>
+</nav>
+<span class="pill">Kannada-first demo</span>
+</header>
+<main>
+<section class="hero">
+<div>
+<p class="eyebrow">VOICE-FIRST • BUILT FOR BHARAT</p>
+<h1>Everyday help,<br>
+<em>in your language.</em>
+</h1>
+<p class="lead">One approachable assistant for public services, small businesses and everyday digital tasks. Speak naturally, get clear next steps.</p>
+<a class="primary" href="#assistants">Explore Sahayak <span>↘</span>
+</a>
+<p class="small">Prototype demo · No account or API key required</p>
+</div>
+<div class="hero-card">
+<div class="orb">✦</div>
+<p class="eyebrow">YOUR SAHAYAK</p>
+<h3>ನಮಸ್ಕಾರ! ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ?</h3>
+<p>Namaskara! How can I help you today?</p>
+<div class="sound"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<span class="small">Choose a helper to get started</span>
+</div>
+</section>
+<section id="assistants" class="section">
+<div class="section-head">
+<div><p class="eyebrow">THREE WAYS TO HELP</p><h2>One Sahayak. Three everyday needs.</h2></div>
+<p>Start with the challenge in front of you. Your assistant guides you one step at a time.</p>
+</div>
+<div class="cards">
+<button class="pillar selected" data-pillar="jana"><span class="num">01 / CIVIC</span><span class="emoji">🏛️</span><h3>JanaSahayak</h3><p>Understand public-service forms, documents and application steps in simple Kannada.</p><b>Explore civic help ↗</b></button>
+<button class="pillar" data-pillar="dukaan"><span class="num">02 / BUSINESS</span><span class="emoji">🧾</span><h3>DukaanDost</h3><p>Make simple sales notes, track customer credit and remember stock checks.</p><b>Explore business help ↗</b></button>
+<button class="pillar" data-pillar="namma"><span class="num">03 / EVERYDAY</span><span class="emoji">🌿</span><h3>NammaCare</h3><p>Understand messages, plan reminders and get step-by-step digital guidance.</p><b>Explore everyday help ↗</b></button>
+</div>
+</section>
+<section class="workspace" id="how">
+<div class="work-copy">
+<p class="eyebrow">TRY THE PROTOTYPE</p><h2 id="helper-title">JanaSahayak</h2>
+<p id="helper-intro">Understand public-service forms and prepare before you visit an office.</p>
+<div class="steps"><span>01 <b>Choose a need</b></span><span>02 <b>Speak or type</b></span><span>03 <b>Get clear steps</b></span></div>
+<div class="notice">This is an early rule-based demo. It does not submit forms, store business records, send reminders or verify live government rules.</div>
+</div>
+<div class="chat">
+<div class="chat-top"><span class="dot"></span><div><b id="chat-name">JanaSahayak</b><small>Ready to help · Demo mode</small></div><span class="lang">ಕನ್ನಡ / EN</span></div>
+<div class="messages" id="messages"><div class="bubble bot">ನಮಸ್ಕಾರ! ನಿಮಗೆ ಯಾವ ಸಹಾಯ ಬೇಕು? ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಕನ್ನಡದಲ್ಲಿ ಟೈಪ್ ಮಾಡಿ ಅಥವಾ ಮೈಕ್ ಬಳಸಿ.</div></div>
+<div class="suggestions" id="suggestions"><button>Explain a government form</button><button>Prepare a document checklist</button></div>
+<div class="composer"><button class="mic" id="mic" title="Speak">🎙</button><input id="question" placeholder="Type your question in Kannada or English…"><button class="send" id="send">Send ↑</button></div>
+<p class="small mic-status" id="mic-status">Voice input depends on browser language support and microphone permission.</p>
+</div>
+</section>
+<section class="section how">
+<p class="eyebrow">DESIGNED FOR ACCESS</p><h2>Less confusion. More confidence.</h2>
+<div class="benefits"><div><b>01 · Voice-led</b><p>Speak naturally instead of navigating complex menus.</p></div><div><b>02 · Local language</b><p>Kannada-first experience with a simple English fallback.</p></div><div><b>03 · Practical next steps</b><p>Break unfamiliar tasks into understandable actions.</p></div></div>
+</section>
+<section id="about" class="footer"><div><p class="eyebrow">SAHAYAK AI</p><h2>Technology should meet people where they are.</h2></div><p>Built as a hackathon prototype by Trupti R · Karnataka, India<br><span class="small">Prototype only. Verify official requirements with the relevant authority. Never share OTPs, passwords or sensitive identity details.</span></p></section>
+</main>
+<script src="{{ url_for('static',filename='app.js') }}"></script>
+</body>
+</html>
