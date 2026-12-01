@@ -15,6 +15,10 @@ python app.py
 
 Open http://localhost:5000. No API key, account, database or `.env` file is required.
 
+## Deploy on Railway (or another Docker host)
+
+The repository includes a production-ready Gunicorn command in the Dockerfile. Create a new Railway project, choose **Deploy from GitHub repo**, select `trupti19T/sahayak-ai`, and deploy using the included Dockerfile. No API key or environment variable is required; the app reads the platform-provided `PORT` automatically. Once the deployment is healthy, use the generated public domain. The `/health` endpoint can be used for a health check.
+
 ## Run with Docker
 
 ```bash
@@ -37,7 +41,7 @@ The interface is Kannada-first. Microphone input uses the browser Web Speech API
 
 ## Architecture and dependencies
 
-Flask serves a responsive HTML/CSS/JavaScript interface and a small JSON endpoint. Runtime dependency: Flask. Voice features rely on browser-native APIs. This keeps the core app free of paid model/API keys and makes it usable offline after dependencies are installed. If browser speech support is unavailable, users can type. Future production work would add verified public-service sources, consent-based encrypted business records, robust regional speech/OCR providers and human escalation. Provider costs, language coverage, service availability and data governance would be evaluated before adoption.
+Gunicorn serves the Flask application, which provides a responsive HTML/CSS/JavaScript interface and a small JSON endpoint. Runtime dependencies: Flask and Gunicorn. Voice features rely on browser-native APIs. This keeps the core app free of paid model/API keys and makes it usable offline after dependencies are installed. If browser speech support is unavailable, users can type. Future production work would add verified public-service sources, consent-based encrypted business records, robust regional speech/OCR providers and human escalation. Provider costs, language coverage, service availability and data governance would be evaluated before adoption.
 
 ## Launch plan
 
