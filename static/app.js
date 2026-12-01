@@ -25,7 +25,7 @@ b.onclick=()=>send(t);
 s.appendChild(b);
 });
 }
-document.querySelectorAll('.pillar').forEach(b=>b.addEventListener('click',()=>selectPillar(b.dataset.pillar)));
+document.querySelectorAll('.pillar').forEach(b=>b.addEventListener('click',()=>{selectPillar(b.dataset.pillar);$('#how').scrollIntoView({behavior:'smooth',block:'start'});}));
 
 async function send(value){const text=(value||$('#question').value).trim();
 if(!text)return;
