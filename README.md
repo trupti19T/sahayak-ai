@@ -15,9 +15,9 @@ python app.py
 
 Open http://localhost:5000. No API key, account, database or `.env` file is required.
 
-## Deploy on Railway (or another Docker host)
+## Deploy on Railway
 
-The repository includes a production-ready Gunicorn command in the Dockerfile. Create a new Railway project, choose **Deploy from GitHub repo**, select `trupti19T/sahayak-ai`, and deploy using the included Dockerfile. No API key or environment variable is required; the app reads the platform-provided `PORT` automatically. Once the deployment is healthy, use the generated public domain. The `/health` endpoint can be used for a health check.
+Connect `trupti19T/sahayak-ai` to a Railway service and set the service's Dockerfile path to `Dockerfile`. The Dockerfile installs Flask and Gunicorn and starts the app on `0.0.0.0:$PORT` (falling back to 5000 for local use). Set the Railway service's public domain target port to `5000` if you explicitly set `PORT=5000`; otherwise target the port Railway assigns. Configure `/health` as the HTTP health-check path. No API key or external AI service is required.
 
 ## Run with Docker
 
